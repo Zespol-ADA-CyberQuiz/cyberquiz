@@ -121,7 +121,7 @@ Role oznaczają odpowiedzialność za „zdrowie” procesu, a nie własność k
 
 | Co | Gdzie |
 |---|---|
-| Komunikacja | Microsoft Teams, zespół „Zespół ADA – CyberQuiz” ([zasady](02-zasady-komunikacji.md)) |
+| Komunikacja | GitHub Discussions w repozytorium, kategorie Ogólny, Produkt, Jakość ([zasady](02-zasady-komunikacji.md), decyzja D-009) |
 | Zadania (oficjalny stan pracy) | GitHub Projects, tablica „CyberQuiz” |
 | Pliki produktu i dokumentacja | repozytorium GitHub `cyberquiz` |
 | Decyzje | [docs/04-dziennik-decyzji.md](04-dziennik-decyzji.md) |

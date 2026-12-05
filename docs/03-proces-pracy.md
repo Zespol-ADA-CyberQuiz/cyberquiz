@@ -8,7 +8,7 @@ Ten dokument opisuje, jak zadanie przechodzi od pomysłu do zaakceptowanego wyni
 
 ## 1. Tablica zadań
 
-Oficjalny stan pracy jest na tablicy **GitHub Projects „CyberQuiz”**. Jeśli tablica i rozmowa na Teams się nie zgadzają, obowiązuje tablica, a rozbieżność trzeba poprawić.
+Oficjalny stan pracy jest na tablicy **GitHub Projects „CyberQuiz”**. Jeśli tablica i rozmowa w Discussions albo na czacie się nie zgadzają, obowiązuje tablica, a rozbieżność trzeba poprawić.
 
 | Kolumna | Znaczenie |
 |---|---|

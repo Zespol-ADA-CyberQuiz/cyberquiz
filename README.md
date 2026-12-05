@@ -31,7 +31,7 @@ Użytkownik otwiera stronę quizu i klika „Rozpocznij”. Widzi kolejno 10 pyt
 |---|---|
 | Repozytorium | [uzupełnić po utworzeniu] |
 | Tablica zadań (GitHub Projects) | [uzupełnić po utworzeniu] |
-| Zespół w Microsoft Teams | [uzupełnić po utworzeniu] |
+| Dyskusje zespołu (GitHub Discussions) | https://github.com/Zespol-ADA-CyberQuiz/cyberquiz/discussions |
 | Działający quiz (GitHub Pages) | [uzupełnić po włączeniu Pages] |
 
 ## Gdzie co jest
