@@ -46,7 +46,7 @@ Zapisujemy tu decyzje, które wpływają na **zakres, narzędzia, strukturę, od
 ## D-002 — Narzędzia pracy zespołowej
 
 - **Data:** 09.11.2026
-- **Status:** obowiązuje
+- **Status:** częściowo zastąpiona przez D-009 (kanały komunikacji)
 - **Uczestnicy:** Andrzej Derewońko, Damian Piec, Artur Adamczewski
 - **Pytanie:** jakich darmowych narzędzi używamy do komunikacji, zadań i plików?
 - **Rozważane opcje:**
@@ -126,3 +126,18 @@ Zapisujemy tu decyzje, które wpływają na **zakres, narzędzia, strukturę, od
 - **Pytanie:** jak oznaczamy wydania i kiedy rotujemy role?
 - **Wybrana opcja:** pierwsze wydanie `v0.1`, drugie (końcowe) `v1.0`, poprawki `v0.1.x`. Role rotujemy po wydaniu v0.1 według planu z karty zespołu.
 - **Uzasadnienie:** prosta, jednoznaczna konwencja zgodna z instrukcją projektu.
+
+## D-009 — Kanały komunikacji w GitHub Discussions zamiast Teams
+
+- **Data:** 05.12.2026
+- **Status:** obowiązuje
+- **Uczestnicy:** Andrzej Derewońko, Damian Piec, Artur Adamczewski
+- **Pytanie:** gdzie prowadzimy kanały Ogólny, Produkt i Jakość, skoro na uczelnianym Microsoft Teams studenci nie mają uprawnień do tworzenia zespołów ani kanałów?
+- **Rozważane opcje:**
+  1. poprosić prowadzącego lub dział IT uczelni o utworzenie zespołu w Teams,
+  2. serwer Discord z trzema kanałami,
+  3. GitHub Discussions w repozytorium `cyberquiz` z kategoriami Ogólny, Produkt i Jakość.
+- **Wybrana opcja:** 3. Do szybkiej koordynacji („dzwonię za 5 min”) używamy czatu grupowego w Teams albo prywatnych wiadomości.
+- **Uzasadnienie:** działa od razu, bo wszyscy mamy konta GitHub i dostęp do repozytorium. Repozytorium jest publiczne, więc prowadzący i inny zespół widzą rozmowy bez proszenia o dostęp. Dyskusje można linkować w zadaniach i Pull Requestach, a cała praca zostaje w jednym narzędziu. Opcja 1 zależy od innych osób i czasu oczekiwania. Opcja 2 dodaje kolejne narzędzie, do którego prowadzący musiałby dostać zaproszenie.
+- **Ryzyko i jak je ograniczamy:** dyskusje w publicznym repozytorium widzi każdy, więc nie piszemy w nich danych osobowych, numerów telefonów ani adresów e-mail.
+- **Skutki / powiązane zadania:** zmiana zadań #2 i #3, `docs/02-zasady-komunikacji.md`, `README.md`, `docs/01-karta-zespolu.md` (punkt 6), `docs/03-proces-pracy.md`.

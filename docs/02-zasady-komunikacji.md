@@ -6,17 +6,17 @@
 
 | Miejsce | Do czego służy |
 |---|---|
-| Teams → kanał **Ogólny** | ogłoszenia, organizacja zespołu, terminy, check-iny |
-| Teams → kanał **Produkt** | implementacja quizu, treść pytań, pytania techniczne |
-| Teams → kanał **Jakość** | prośby o review, wyniki testów, decyzje o wydaniu |
+| GitHub **Discussions** → kategoria **Ogólny** | ogłoszenia, organizacja zespołu, terminy, check-iny |
+| GitHub **Discussions** → kategoria **Produkt** | implementacja quizu, treść pytań, pytania techniczne |
+| GitHub **Discussions** → kategoria **Jakość** | prośby o review, wyniki testów, decyzje o wydaniu |
 | GitHub **Issues + Projects** | oficjalny stan pracy: każde zadanie, właściciel, status, blokady |
 | GitHub **Pull Requests** | propozycje zmian i review |
 | `docs/04-dziennik-decyzji.md` | ostateczne decyzje zespołu |
-| Wiadomości prywatne | tylko krótka koordynacja („dzwonię za 5 min”) |
+| Czat grupowy w Teams, wiadomości prywatne | tylko krótka koordynacja („dzwonię za 5 min”) |
 
-**Zasada:** jeśli ustalenie wpływa na projekt, ląduje we wspólnym miejscu (kanał, Issue, dziennik decyzji), a nie zostaje w prywatnej wiadomości ani w czyjejś pamięci.
+**Zasada:** jeśli ustalenie wpływa na projekt, ląduje we wspólnym miejscu (Discussions, Issue, dziennik decyzji), a nie zostaje w czacie, prywatnej wiadomości ani w czyjejś pamięci.
 
-Każdy kanał ma przypiętą wiadomość z linkami do repozytorium, tablicy i działającego quizu.
+W kategorii Ogólny jest przypięta dyskusja z linkami do repozytorium, tablicy i działającego quizu. Każdy z nas obserwuje repozytorium (**Watch → All Activity**), żeby dostawać powiadomienia o nowych dyskusjach. Dyskusje są publiczne, więc nie piszemy w nich danych osobowych. Kanały wybraliśmy w decyzji D-009.
 
 ## 2. Czas odpowiedzi
 
@@ -29,7 +29,7 @@ Każdy kanał ma przypiętą wiadomość z linkami do repozytorium, tablicy i dz
 
 **Domyślnie piszemy asynchronicznie.** Status jest na tablicy, materiały w repozytorium, a rutynowe pytania na kanale.
 
-**Krótkie spotkanie na Teams (do 20 minut)** robimy, gdy:
+**Krótkie spotkanie online (do 20 minut, np. połączenie w czacie grupowym Teams)** robimy, gdy:
 
 - trzeba rozwiązać niejasność, której nie da się szybko wyjaśnić w wiadomościach,
 - trzeba wybrać między kilkoma opcjami,
