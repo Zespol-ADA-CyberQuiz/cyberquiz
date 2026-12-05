@@ -58,7 +58,7 @@ To nie jest raport z każdej czynności. Szczegóły są na tablicy i w repozyto
 
 Gdy nie możesz skończyć zadania, nie rozumiesz, co ma być wynikiem, albo czekasz na cudzą pracę:
 
-1. **Przesuń zadanie do kolumny „Blocked”** i dodaj etykietę `blocked`.
+1. **Przesuń zadanie do kolumny „Zablokowane”** i dodaj etykietę `blocked`.
 2. **Dopisz komentarz w zadaniu:** co blokuje, od czego zależy i czego potrzebujesz.
 3. **Oznacz koordynatora** (@) na kanale **Produkt** lub **Jakość**.
 4. Koordynator w ciągu 24 godzin decyduje razem z zespołem, czy:
@@ -68,7 +68,7 @@ Gdy nie możesz skończyć zadania, nie rozumiesz, co ma być wynikiem, albo cze
    - dać pomoc (np. praca w parze).
 5. Decyzję zapisujemy w komentarzu zadania, a jeśli dotyczy zakresu, także w dzienniku decyzji.
 
-**Milczenie nie jest sposobem na zarządzanie opóźnieniem.** Jeśli zadanie stoi w „In progress” dłużej niż 3 dni bez żadnego ruchu, koordynator pyta właściciela o stan.
+**Milczenie nie jest sposobem na zarządzanie opóźnieniem.** Jeśli zadanie stoi w „W toku” dłużej niż 3 dni bez żadnego ruchu, koordynator pyta właściciela o stan.
 
 Jeśli zespół nie może sam rozwiązać problemu zagrażającego projektowi, opisujemy fakty i możliwe opcje i prosimy prowadzącego o decyzję.
 

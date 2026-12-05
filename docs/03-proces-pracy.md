@@ -12,18 +12,18 @@ Oficjalny stan pracy jest na tablicy **GitHub Projects „CyberQuiz”**. Jeśli
 
 | Kolumna | Znaczenie |
 |---|---|
-| **Backlog** | zadanie zapisane, czeka (brak kryteriów albo nie teraz) |
-| **Ready** | ma kryteria akceptacji i właściciela, zależności są spełnione, można zaczynać |
-| **In progress** | właściciel naprawdę nad tym pracuje |
-| **In review** | wynik jest gotowy, otwarty Pull Request czeka na review innej osoby |
-| **Done** | spełnia [Definition of Done](#3-definition-of-done) |
-| **Blocked** | stoi, w komentarzu jest opisane, co blokuje i czego potrzeba |
+| **Oczekujące** | zadanie zapisane, czeka (brak kryteriów albo nie teraz) |
+| **Gotowe do pracy** | ma kryteria akceptacji i właściciela, zależności są spełnione, można zaczynać |
+| **W toku** | właściciel naprawdę nad tym pracuje |
+| **Do sprawdzenia** | wynik jest gotowy, otwarty Pull Request czeka na review innej osoby |
+| **Zrobione** | spełnia [Definition of Done](#3-definition-of-done) |
+| **Zablokowane** | stoi, w komentarzu jest opisane, co blokuje i czego potrzeba |
 
 **Zasady:**
 
 - każde aktywne zadanie ma **jednego właściciela** (pole *Assignees*). Inni mogą pomagać, ale za ruch do przodu odpowiada właściciel,
 - w zadaniu wpisujemy też **reviewera** (w treści zadania),
-- jedna osoba ma naraz maksymalnie **2 zadania w „In progress”**,
+- jedna osoba ma naraz maksymalnie **2 zadania w „W toku”**,
 - koordynator co tydzień sprawdza, czy tablica odpowiada rzeczywistości i czy praca jest równo rozłożona.
 
 ---
@@ -62,17 +62,17 @@ Kryteria możemy **doprecyzować przed rozpoczęciem pracy**, ale **nie wolno ic
 
 ## 3. Definition of Done
 
-Zadanie jest **Done** dopiero wtedy, gdy **wszystkie** punkty są spełnione:
+Zadanie trafia do **Zrobione** dopiero wtedy, gdy **wszystkie** punkty są spełnione:
 
 1. ☐ oczekiwany wynik istnieje w repozytorium (albo we wskazanym wspólnym miejscu),
 2. ☐ każde kryterium akceptacji zostało sprawdzone i oznaczone jako ✅ spełnione, ❌ niespełnione albo ⚠️ nie dało się sprawdzić,
 3. ☐ review wykonała **inna osoba niż autor**,
 4. ☐ wymagane poprawki zostały naniesione, a kryteria, których dotyczyły, sprawdzone ponownie,
 5. ☐ powiązana dokumentacja jest aktualna (w tym samym Pull Requeście),
-6. ☐ Pull Request jest scalony do `main`, a zadanie zamknięte i przeniesione do **Done**,
+6. ☐ Pull Request jest scalony do `main`, a zadanie zamknięte i przeniesione do **Zrobione**,
 7. ☐ jest dowód sprawdzenia (patrz punkt 5).
 
-Zadanie z kryterium ❌ albo ⚠️ **nie trafia do Done**. Wraca do „In progress”.
+Zadanie z kryterium ❌ albo ⚠️ **nie trafia do Zrobione**. Wraca do „W toku”.
 
 ---
 
@@ -80,11 +80,11 @@ Zadanie z kryterium ❌ albo ⚠️ **nie trafia do Done**. Wraca do „In progr
 
 ### Przebieg zmiany
 
-1. Bierzesz zadanie z „Ready”, przypisujesz siebie i przesuwasz do „In progress”.
+1. Bierzesz zadanie z „Gotowe do pracy”, przypisujesz siebie i przesuwasz do „W toku”.
 2. Tworzysz gałąź o nazwie `nr-zadania-krotki-opis`, np. `6-wyswietlanie-pytan`.
 3. Robisz zmiany w małych commitach z opisem, np. `#6 Dodano przycisk Zatwierdź`.
 4. Otwierasz **Pull Request** do `main`. W opisie piszesz `Closes #6`, wypełniasz szablon i wskazujesz reviewera.
-5. Przesuwasz zadanie do „In review” i piszesz na kanale **Jakość**.
+5. Przesuwasz zadanie do „Do sprawdzenia” i piszesz na kanale **Jakość**.
 6. Reviewer sprawdza wynik względem zadania i zakresu, a potem zatwierdza albo prosi o zmiany.
 7. Autor nanosi poprawki i odpowiada na komentarze.
 8. Po zatwierdzeniu PR scala **autor albo właściciel repozytorium**.
